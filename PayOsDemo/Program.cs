@@ -17,6 +17,7 @@ builder.Services.AddHttpClient<IPayOsService, PayOsService>();
 builder.Services.AddScoped<ICoinService, CoinService>();
 
 
+builder.Configuration.AddEnvironmentVariables();
 
 var app = builder.Build();
 using (var scope = app.Services.CreateScope())
