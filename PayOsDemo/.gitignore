@@ -1,0 +1,10 @@
+# secrets
+appsettings.Development.json
+
+# build output
+bin/
+obj/
+
+# user specific
+.vs/
+*.user

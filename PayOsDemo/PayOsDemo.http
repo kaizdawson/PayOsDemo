@@ -1,0 +1,6 @@
+@PayOsDemo_HostAddress = http://localhost:5178
+
+GET {{PayOsDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
